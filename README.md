@@ -204,9 +204,9 @@ Logic compilers, netlists and proofs are under [`hardware/`](hardware/).
 | `voter`, size | 1145 LUT-6 | 987 LUT-6 |
 | `voter`, depth | 11 levels | 9 levels |
 | `multiplier`, size | 4282 LUT-6 | 3420 LUT-6 |
-| `multiplier`, depth | 25 levels | 11 levels |
+| `multiplier`, depth | 25 levels | 10 levels, 5129 LUT-6 |
 | `square`, size | 2894 LUT-6 | 2421 LUT-6 |
-| `square`, depth | 10 levels, 3690 LUT-6 | 9 levels, 3802 LUT-6 |
+| `square`, depth | 10 levels, 3690 LUT-6 | 9 levels, 3149 LUT-6 |
 | `sqrt`, size | 2958 LUT-6 | 2174 LUT-6 |
 | `sqrt`, depth | 150 levels, 45934 LUT-6 | 103 levels, 32337 LUT-6 |
 | `hyp`, size | 36451 LUT-6 | 24436 LUT-6 |
@@ -217,8 +217,9 @@ Logic compilers, netlists and proofs are under [`hardware/`](hardware/).
 | `sin`, depth | 10 levels, 666529 LUT-6 | 10 levels, 360269 LUT-6 |
 | `log2`, size | 5986 LUT-6 | 4099 LUT-6 |
 | `log2`, depth | 51 levels, 9391 LUT-6 | 23 levels, 7978 LUT-6 |
-| `arbiter`, size | 259 LUT-6 | 256 LUT-6 |
+| `arbiter`, size | 259 LUT-6 | 237 LUT-6 |
 | `arbiter`, depth | 5 levels, 369 LUT-6 | 4 levels, 1477 LUT-6 |
+| `priority`, size | 86 LUT-6 | 79 LUT-6 |
 | `adder`, depth | 5 levels, 339 LUT-6 | 4 levels, 558 LUT-6 |
 | `max`, size | 511 LUT-6 | 510 LUT-6 |
 | `max`, depth | 6 levels, 1006 LUT-6 | 6 levels, 868 LUT-6 |
@@ -233,14 +234,16 @@ Logic compilers, netlists and proofs are under [`hardware/`](hardware/).
 | `mem_ctrl`, size | 1669 LUT-6 | 1666 LUT-6 |
 | `mem_ctrl`, depth | 5 levels, 1716 LUT-6 | 5 levels, 1714 LUT-6 |
 | `int2float`, depth | 2 levels, 23 LUT-6 | 2 levels, 21 LUT-6 |
-| `sixteen`, size | 3282958 LUT-6 | 12691 LUT-6 |
-| `twenty`, size | 4166467 LUT-6 | 12719 LUT-6 |
-| `twentythree`, size | 470892 LUT-6 | 12744 LUT-6 |
-| `sixteen`, depth | 14 levels, 3387001 LUT-6 | 9 levels, 407332 LUT-6 |
-| `twenty`, depth | 14 levels, 4381634 LUT-6 | 9 levels, 419071 LUT-6 |
-| `twentythree`, depth | 15 levels, 4913996 LUT-6 | 9 levels, 468313 LUT-6 |
+| `sixteen`, size | 3282958 LUT-6 | 10642 LUT-6 |
+| `twenty`, size | 4166467 LUT-6 | 10286 LUT-6 |
+| `twentythree`, size | 470892 LUT-6 | 10278 LUT-6 |
+| `sixteen`, depth | 14 levels, 3387001 LUT-6 | 9 levels, 274162 LUT-6 |
+| `twenty`, depth | 14 levels, 4381634 LUT-6 | 9 levels, 294485 LUT-6 |
+| `twentythree`, depth | 15 levels, 4913996 LUT-6 | 9 levels, 335814 LUT-6 |
 
 [`hardware/epfl-mtm/`](hardware/epfl-mtm/) holds `sixteen`, `twenty` and `twentythree`, the 16 to 23 million gate circuits of the suite. They are the truth table of a Fibonacci loop in 64-bit integers; the netlists compute it, and each is proven equivalent to the original in minutes without a solver.
+
+[`hardware/epfl-2027-round1/`](hardware/epfl-2027-round1/) holds the ten netlists of the 2027 round-one submission to lsils/benchmarks, each with a checker that runs against the original circuit: `EPFL_DIR=/path/to/EPFLfull ./run_all.sh`.
 
 [`hardware/iwls/`](hardware/iwls/) holds the rules behind twenty functions of the IWLS 2026 contest, which gives them as truth tables only. For ten of them the circuit built from the rule is smaller than the smallest of the twelve teams: 519 to 683 AND nodes where the contest has 2,868 to 8,383, and 1,067 to 2,056 where it has 1,573 to 21,553. [`hardware/iwls/2025/`](hardware/iwls/2025/) does the same for the 2025 contest: the exact rules of twenty-six floating-point functions and eleven circuits smaller than the smallest of the four teams, among them an 8-bit multiplier in 303 AND nodes where the contest has 2,327.
 
