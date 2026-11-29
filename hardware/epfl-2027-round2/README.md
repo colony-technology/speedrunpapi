@@ -5,7 +5,7 @@ Five LUT-6 netlists for the EPFL combinational benchmark suite, submitted to lsi
 | row | LUT-6 / levels | check |
 | --- | ---: | --- |
 | sin, depth | 153,392 / 10 | `check_sin.c`: evaluates the netlist and `sin.aig` on all 2^24 inputs (0 differ) |
-| log2, depth | 7,990 / 22 | `check_cuda.cu` (or `check.c`): evaluates the netlist and `log2.aig` on all 2^32 inputs (0 differ) |
+| log2, depth | 7,982 / 22 | `check_cuda.cu` (or `check.c`): evaluates the netlist and `log2.aig` on all 2^32 inputs (0 differ) |
 | priority, size | 79 / 21 | ABC `cec` against `priority.aig` / `priority.blif` (and `independent_priority_checker.py`) |
 | arbiter, size | 237 / 65 | ABC `cec` against `arbiter.aig` / `arbiter.blif` (and `independent_arbiter_checker.py`) |
 | int2float, size | 15 / 4 | ABC `cec` against `int2float.aig` / `int2float.blif` (and `check_int2float.py` on all 2,048 inputs) |
