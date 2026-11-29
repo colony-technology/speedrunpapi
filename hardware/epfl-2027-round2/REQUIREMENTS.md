@@ -9,6 +9,7 @@
    - `arithmetic/log2/aiger/log2.aig`
    - `random_control/priority/blif/priority.blif`
    - `random_control/round_robin_arbiter/blif/arbiter.blif`
+   - `random_control/int2float/blif/int2float.blif`
 
 Usage:
 ```sh

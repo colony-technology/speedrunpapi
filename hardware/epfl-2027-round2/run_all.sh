@@ -17,6 +17,11 @@ echo "=== [arbiter-size] ==="
     "$ABC" -c "read_blif arbiter_size_2027.blif; print_stats" && \
     "$PYTHON" independent_arbiter_checker.py --netlist arbiter_size_2027.blif --orig "$EPFL_DIR/random_control/round_robin_arbiter/blif/arbiter.blif" --abc "$ABC")
 
+echo "=== [int2float-size] ==="
+(cd "$ROOT_DIR/int2float-size" && \
+    "$ABC" -c "read_blif int2float_size_2027.blif; print_stats" && \
+    "$PYTHON" check_int2float.py int2float_size_2027.blif "$EPFL_DIR/random_control/int2float/blif/int2float.blif" "$ABC")
+
 echo "=== [sin-depth] ==="
 (cd "$ROOT_DIR/sin-depth" && \
     "$ABC" -c "read_blif sin_depth_2027.blif.gz; print_stats" && \
@@ -36,4 +41,4 @@ echo "=== [log2-depth] ==="
         /tmp/check_log2 "$EPFL_DIR/arithmetic/log2/aiger/log2.aig" /tmp/log2_depth_2027.blif tables.json "$THREADS"; \
     fi)
 
-echo "=== ALL 4 ROUND 2 ROWS PASSED ==="
+echo "=== ALL 5 ROUND 2 ROWS PASSED ==="

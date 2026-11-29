@@ -1,6 +1,6 @@
 # `log2-depth`
 
-Function: unsigned 32-bit binary logarithm $\log_2(x / 2^{31})$ to 32 fraction bits, matching `arithmetic/log2.aig` on all $2^{32}$ inputs.
+Function: the fixed-point binary logarithm of `arithmetic/log2.aig`, with a 32-bit input and a 32-bit output, matching `arithmetic/log2.aig` on all $2^{32}$ inputs.
 
 - SHA-256 (`log2_depth_2027.blif.gz`): `dcf944414cf87ada7810ccce7b9616995d4077a4a664d8f664e76b42debeaa84`
 - SHA-256 (uncompressed `log2_depth_2027.blif`): `9318194db4cc673059e9561a8062d3a2dec50213f1fc8470782f643a44827467`
