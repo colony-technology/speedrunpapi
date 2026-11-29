@@ -15,7 +15,7 @@ Counts are `nd` and `lev` from ABC `print_stats`.
 Each folder's `CHECK.md` gives the function, the command and its expected output. To run all five:
 
 ```sh
-EPFL_DIR=/path/to/EPFLfull ./run_all.sh
+EPFL_DIR=/path/to/benchmarks ./run_all.sh
 ```
 
-`REQUIREMENTS.md` lists what the checkers need. `EPFLfull` is the unpacked `EPFL_complete.tar.gz` from Zenodo record 2572934.
+`REQUIREMENTS.md` lists what the checkers need. `EPFL_DIR` is a checkout of https://github.com/lsils/benchmarks.

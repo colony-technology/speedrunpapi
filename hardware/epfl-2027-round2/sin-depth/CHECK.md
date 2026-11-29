@@ -10,7 +10,7 @@ Command:
 yosys-abc -c "read_blif sin_depth_2027.blif.gz; print_stats" && \
 gunzip -c sin_depth_2027.blif.gz > /tmp/sin_depth_2027.blif && \
 cc -O3 -o /tmp/check_sin check_sin.c -lm -lpthread && \
-/tmp/check_sin "$EPFL_DIR/arithmetic/sin/aiger/sin.aig" /tmp/sin_depth_2027.blif 8
+/tmp/check_sin "$EPFL_DIR/arithmetic/sin.aig" /tmp/sin_depth_2027.blif 8
 ```
 
 Expected output:

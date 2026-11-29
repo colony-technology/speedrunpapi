@@ -7,8 +7,8 @@ Function: the 11-bit integer to 7-bit floating-point conversion of `random_contr
 Command:
 ```sh
 yosys-abc -c "read_blif int2float_size_2027.blif; print_stats" && \
-yosys-abc -c "cec $EPFL_DIR/random_control/int2float/aiger/int2float.aig int2float_size_2027.blif" && \
-python3 check_int2float.py int2float_size_2027.blif "$EPFL_DIR/random_control/int2float/blif/int2float.blif" yosys-abc
+yosys-abc -c "cec $EPFL_DIR/random_control/int2float.aig int2float_size_2027.blif" && \
+python3 check_int2float.py int2float_size_2027.blif "$EPFL_DIR/random_control/int2float.blif" yosys-abc
 ```
 
 Expected output:

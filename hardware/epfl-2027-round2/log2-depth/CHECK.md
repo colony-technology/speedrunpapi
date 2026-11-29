@@ -10,7 +10,7 @@ Full $2^{32}$ exhaustive command (CUDA GPU, ~115 s on NVIDIA L4):
 yosys-abc -c "read_blif log2_depth_2027.blif.gz; print_stats" && \
 gunzip -c log2_depth_2027.blif.gz > /tmp/log2_depth_2027.blif && \
 nvcc -O3 -o /tmp/check_cuda check_cuda.cu && \
-/tmp/check_cuda "$EPFL_DIR/arithmetic/log2/aiger/log2.aig" /tmp/log2_depth_2027.blif
+/tmp/check_cuda "$EPFL_DIR/arithmetic/log2.aig" /tmp/log2_depth_2027.blif
 ```
 
 Expected output:
@@ -26,5 +26,5 @@ CPU alternative (all $2^{32}$ inputs with 8 threads via `check.c`):
 ```sh
 gunzip -c log2_depth_2027.blif.gz > /tmp/log2_depth_2027.blif && \
 cc -O3 -o /tmp/check_log2 check.c -lpthread && \
-/tmp/check_log2 "$EPFL_DIR/arithmetic/log2/aiger/log2.aig" /tmp/log2_depth_2027.blif tables.json 8
+/tmp/check_log2 "$EPFL_DIR/arithmetic/log2.aig" /tmp/log2_depth_2027.blif tables.json 8
 ```

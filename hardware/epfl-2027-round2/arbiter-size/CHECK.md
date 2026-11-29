@@ -4,7 +4,7 @@ Function: 128-client cyclic priority-pointer round-robin arbiter ($\text{grant}[
 
 Command:
 ```sh
-yosys-abc -c "read_blif arbiter_size_2027.blif; print_stats" && python3 independent_arbiter_checker.py --netlist arbiter_size_2027.blif --orig "$EPFL_DIR/random_control/round_robin_arbiter/blif/arbiter.blif" --abc yosys-abc
+yosys-abc -c "read_blif arbiter_size_2027.blif; print_stats" && python3 independent_arbiter_checker.py --netlist arbiter_size_2027.blif --orig "$EPFL_DIR/random_control/arbiter.blif" --abc yosys-abc
 ```
 
 Expected output:

@@ -4,7 +4,7 @@ Function: 128-input priority encoder returning highest active index $P[6..0] = \
 
 Command:
 ```sh
-yosys-abc -c "read_blif priority_size_2027.blif; print_stats" && python3 independent_priority_checker.py --netlist priority_size_2027.blif --orig "$EPFL_DIR/random_control/priority/blif/priority.blif" --abc yosys-abc
+yosys-abc -c "read_blif priority_size_2027.blif; print_stats" && python3 independent_priority_checker.py --netlist priority_size_2027.blif --orig "$EPFL_DIR/random_control/priority.blif" --abc yosys-abc
 ```
 
 Expected output:

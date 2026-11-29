@@ -1,6 +1,6 @@
 /* Direct 2^32-input GPU + CPU equivalence checker for EPFL `log2` (32 inputs, 32 outputs).
  *
- * Compiles on Colab GPU with:
+ * Compiles with:
  *   nvcc -O3 -o check_cuda check_cuda.cu
  *   ./check_cuda log2.aig log2_size_2027.blif [log2_depth_2027.blif ...]
  *
