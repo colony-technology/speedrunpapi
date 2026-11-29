@@ -83,15 +83,6 @@ The two recurrences themselves are proved in Lean 4 for every width, core librar
 
 `test_mul.py` runs exhaustive simulation at small widths and removes minterms one at a time: 191 altered 8-bit netlists, none accepted with a wrong product.
 
-## Paid evaluation
-
-One block of yours, in your flow: 7,000 USD, fixed.
-
-You send the function, width, FPGA family and your reference RTL. You receive the LUT netlist as Verilog, the proof files with the independent checker, and a comparison sheet measured in your flow.
-Full refund if the delivered block does not beat your reference on LUT count or logic depth.
-
-Pay: https://buy.stripe.com/4gM7sKem28IDcQq0Jt6c008 · Questions: lmtlssss@colony.technology
-
-Larger work, by contract: the same address.
+For direct contract work, write lmtlssss@colony.technology.
 
 Python 3.9+, standard library only. Licence: see `LICENSE.md` at the repository root.

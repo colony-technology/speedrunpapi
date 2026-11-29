@@ -51,17 +51,6 @@ python3 lean_proof.py --netlist out/threshold.blif --derivation out/derivation.j
 python3 test_threshold.py
 ```
 
-## Paid evaluation
-
-One block of yours, in your flow: 7,000 USD, fixed.
-
-You send the function, width, FPGA family and your reference RTL. You receive the LUT netlist as Verilog, the proof files with the independent checker, and a comparison sheet measured in your flow.
-Full refund if the delivered block does not beat your reference on LUT count or logic depth.
-
-Pay: https://buy.stripe.com/4gM7sKem28IDcQq0Jt6c008 · Questions: lmtlssss@colony.technology
-
-Larger work, by contract: the same address.
-
 ## Proof
 
 Three checks, sharing no code:
@@ -73,5 +62,7 @@ Three checks, sharing no code:
    `epfl-voter/voter_size.lean` (993 LUT-6) in 26 s, `epfl-voter/voter_depth.lean` (9 levels) in 91 s, `epfl-voter/voter_size_987.lean` (987 LUT-6) in 105 s.
    Run `lean epfl-voter/voter_depth.lean`.
 3. `bdd_threshold_check.cpp` compares canonical BDDs without any certificate. Completes for n up to 127.
+
+For direct contract work, write lmtlssss@colony.technology.
 
 Python 3.9+, standard library only. Licence: see `LICENSE.md` at the repository root.

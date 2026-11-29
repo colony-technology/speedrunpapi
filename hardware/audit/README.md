@@ -311,13 +311,4 @@ fma (1.0, -0.0, -0.0), binary32                      expected 80000000       lib
 
 Wrappers, exact reference and the workflow that makes the Verilog: [`xls-apfloat/`](xls-apfloat).
 
-## Your block
-
-One core or IP block of yours, audited this way: 1,800 USD, fixed.
-
-You send the RTL, the commit and the specification it is built to. You receive the vector counts, every mismatch reduced to a one-line reproducer with the faulty line, and the fix.
-Full refund if no defect is found.
-
-Pay: https://buy.stripe.com/28E6oGa5M6AvbMm9fZ6c006 · Questions: lmtlssss@colony.technology
-
-Larger work, by contract: the same address.
+For direct contract work, write lmtlssss@colony.technology.
