@@ -3,7 +3,7 @@
 1. `python3` (Python 3.9+ standard library only).
 2. `yosys-abc` (stock ABC, override via `ABC=/path/to/yosys-abc`).
 3. `cc` (standard C99 compiler with `-lpthread` and `-lm`, used by `check_sin.c` and CPU `check.c`).
-4. `nvcc` + CUDA GPU (optional; used by `check_cuda.cu` to check all $2^{32}$ inputs of `log2` in ~115 s on an NVIDIA L4; without a GPU, `run_all.sh` falls back to `check.c` on CPU).
+4. `nvcc` + CUDA GPU (optional; used by `check_cuda.cu` to check all $2^{32}$ inputs of `log2` in ~270 s on a Tesla T4; without a GPU, `run_all.sh` falls back to `check.c` on CPU).
 5. `EPFL_DIR` environment variable pointing to a checkout of https://github.com/lsils/benchmarks, containing:
    - `arithmetic/sin.aig`
    - `arithmetic/log2.aig`
