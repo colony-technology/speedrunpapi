@@ -2,7 +2,7 @@
 
 Function: the 11-bit integer to 7-bit floating-point conversion of `random_control/int2float.aig` (inputs `B[0..10]`, outputs `M[0..3]` and `E[0..2]`).
 
-- SHA-256 (`int2float_size_2027.blif`): `9da4a25252f89185ef5e3397c819508b5bea067fa4a7b332956a2fc651ce3b82`
+- SHA-256 (`int2float_size_2027.blif`): `20b5157f5095a52b58aecbf96a28e20bd7d7d15ed36da8de13e021e70e10daf9`
 
 Command:
 ```sh
@@ -13,7 +13,7 @@ python3 check_int2float.py int2float_size_2027.blif "$EPFL_DIR/random_control/in
 
 Expected output:
 ```text
-int2float                     : i/o =   11/    7  lat =    0  nd =    15  edge =     90  cube =    73  lev = 4
+int2float                     : i/o =   11/    7  lat =    0  nd =    14  edge =     82  cube =    76  lev = 5
 Networks are equivalent.
-{'ok': True, 'exhaustive_2048': True, 'abc_cec': True, 'luts': 15, 'sha256': '9da4a25252f89185ef5e3397c819508b5bea067fa4a7b332956a2fc651ce3b82'}
+{'ok': True, 'exhaustive_2048': True, 'abc_cec': True, 'luts': 14, 'sha256': '20b5157f5095a52b58aecbf96a28e20bd7d7d15ed36da8de13e021e70e10daf9'}
 ```
