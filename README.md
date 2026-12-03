@@ -1,3 +1,9 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/mark-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/mark.svg">
+  <img alt="speedrunpapi" src="assets/mark.svg" width="112">
+</picture>
+
 # speedrunpapi
 
 speedrunpapi, the universal engine: exact results with independent proofs, by [colony.technology](https://colony.technology). It runs output determinism for Circom and R1CS, bounded exact mathematics, bit-exact ONNX plans, audited arithmetic cores, circuit blocks with proofs, and exact models.
